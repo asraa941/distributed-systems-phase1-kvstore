@@ -1,0 +1,15 @@
+{
+  "greeting": "Hello, World!",
+  "numbers": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "user:1234": {
+    "name": "Amin Alavi",
+    "age": 23,
+    "email": "a.alavi@fum.ir"
+  }
+}
